@@ -1,0 +1,12 @@
+[general]
+import = [
+    "tokyo-night.toml",
+]
+
+[window]
+dimensions = { columns = 150, lines = 40 }
+resize_increments = true
+
+[font]
+normal = { family = "CaskaydiaCove Nerd Font" }
+
